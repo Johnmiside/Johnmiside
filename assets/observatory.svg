@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+<title id="title">Johnmiside · AI 工具开发与创意编程</title>
+<desc id="desc">暮色中的山巅观测站。星轨划过橙色地平线，一架望远镜对准天空里最亮的星。</desc>
+<defs>
+  <linearGradient id="sky" x2=".2" y2="1">
+    <stop stop-color="#06112a"/><stop offset=".54" stop-color="#172e61"/><stop offset=".82" stop-color="#55658b"/><stop offset="1" stop-color="#f7997c"/>
+  </linearGradient>
+  <radialGradient id="dusk" cx=".745" cy=".94" r=".55" gradientTransform="translate(0 -.55) scale(1 1.6)">
+    <stop stop-color="#ffdfa1"/><stop offset=".25" stop-color="#f98567"/><stop offset=".52" stop-color="#b96982" stop-opacity=".72"/><stop offset=".8" stop-color="#54518c" stop-opacity=".34"/><stop offset="1" stop-color="#28376f" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ink"><stop stop-color="#061026" stop-opacity=".76"/><stop offset=".4" stop-color="#061026" stop-opacity=".59"/><stop offset=".71" stop-color="#061026" stop-opacity="0"/></linearGradient>
+  <linearGradient id="comet" x1="1" y1="0" x2="0" y2="1">
+    <stop stop-color="#ffdfbb" stop-opacity="0"/><stop offset=".95" stop-color="#ffeacc"/>
+  </linearGradient>
+  <linearGradient id="metal"><stop stop-color="#f9c3ac"/><stop offset=".23" stop-color="#d88a83"/><stop offset=".54" stop-color="#88668a"/><stop offset=".55" stop-color="#475077"/><stop offset="1" stop-color="#182c50"/></linearGradient>
+  <radialGradient id="spark"><stop stop-color="#fff9d6"/><stop offset=".15" stop-color="#ffb573" stop-opacity=".95"/><stop offset="1" stop-color="#fe7453" stop-opacity="0"/></radialGradient>
+  <path id="star" d="M0 -13Q1 -1 11 0Q1 1 0 13Q-1 1 -11 0Q-1 -1 0 -13Z"/>
+  <path id="tree" d="M0 0L-3 0L-2 -6L-12 -4L-7 -15L-11 -14L-6 -24L-9 -23L-4 -33L-6 -33L0 -54L5 -33L4 -33L8 -23L5 -24L11 -13L7 -15L12 -4L2 -6L3 0Z"/>
+  <clipPath id="edge"><rect width="1440" height="430" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<path fill="url(#sky)" d="M0 0H1440V430H0Z"/>
+<path fill="url(#dusk)" d="M0 0H1440V430H0Z"/>
+<path fill="url(#ink)" d="M0 0H1440V430H0Z"/>
+<g fill="#fff2ce">
+<path d="M294 47h.1M1167 311h.1M92 23h.1M1176 198h.1M1018 115h.1M777 215h.1M1002 251h.1M1060 232h.1M897 185h.1M771 7h.1M1113 280h.1M930 285h.1M1180 265h.1M1322 4h.1M803 110h.1M1107 307h.1M802 36h.1M639 6h.1M1310 195h.1M316 18h.1M983 122h.1M77 49h.1M913 239h.1M1377 307h.1M1280 256h.1M1267 165h.1M545 51h.1M1173 204h.1M751 284h.1M1433 213h.1M1327 47h.1M882 65h.1M1355 73h.1M1284 178h.1M1396 136h.1M940 227h.1M1219 257h.1M255 60h.1M809 155h.1M1150 122h.1M69 0h.1M933 35h.1M845 267h.1M300 57h.1M1237 306h.1M507 15h.1M770 146h.1M430 11h.1M787 159h.1M1075 74h.1M902 232h.1M671 43h.1M1089 187h.1M717 297h.1M755 147h.1M1128 137h.1M910 70h.1M843 252h.1M1163 277h.1M1381 97h.1M1372 137h.1M765 211h.1M1028 1h.1M926 35h.1M1236 72h.1" stroke="#fff" stroke-width="1.5" opacity="0.39" stroke-linecap="round"/>
+<path d="M1107 165h.1M762 88h.1M1134 190h.1M197 29h.1M689 44h.1M660 40h.1M827 217h.1M1253 107h.1M832 42h.1M1337 139h.1M69 22h.1M924 288h.1M1229 263h.1M406 40h.1M902 236h.1M609 39h.1M948 196h.1M1274 314h.1M815 156h.1M833 254h.1M95 2h.1M1334 155h.1M1024 289h.1M774 202h.1M1106 125h.1M982 103h.1M1327 73h.1M1112 130h.1M823 143h.1M989 161h.1M1106 194h.1M1248 198h.1M1012 297h.1M845 30h.1M1259 33h.1M1237 188h.1M1385 256h.1M1389 283h.1M1391 311h.1M1202 62h.1M789 131h.1M897 107h.1M1367 179h.1" stroke="#fff" stroke-width="2.1" opacity="0.56" stroke-linecap="round"/>
+<path d="M906 5h.1M456 48h.1M1280 179h.1M790 18h.1M1306 57h.1M1265 109h.1M242 66h.1M304 26h.1M858 182h.1M1419 114h.1M922 20h.1M1246 109h.1M302 53h.1M597 21h.1M818 152h.1M909 222h.1M130 39h.1M827 39h.1M1090 128h.1M1261 150h.1M1039 309h.1M900 19h.1" stroke="#fff" stroke-width="2.8" opacity="0.78" stroke-linecap="round"/>
+<path d="M43 38h.1M239 55h.1M944 295h.1M1345 42h.1M837 208h.1M965 270h.1M1271 291h.1M1212 79h.1M312 63h.1" stroke="#fff" stroke-width="3.2" opacity="0.87" stroke-linecap="round"/>
+<use href="#star" transform="translate(249 37) scale(0.38)"/>
+<use href="#star" transform="translate(693 98) scale(0.49)"/>
+<use href="#star" transform="translate(783 207) scale(0.79)"/>
+<use href="#star" transform="translate(732 275) scale(0.46)"/>
+<use href="#star" transform="translate(827 63) scale(0.38)"/>
+<use href="#star" transform="translate(1016 43) scale(0.48)"/>
+<use href="#star" transform="translate(1103 157) scale(0.56)"/>
+<use href="#star" transform="translate(1357 103) scale(0.9)"/>
+<use href="#star" transform="translate(1400 204) scale(0.49)"/>
+</g>
+<g fill="none" stroke="#ffd2a9">
+<path opacity=".42" stroke-width="1.5" d="M608 443 Q905 34 1421 50"/>
+<path opacity=".48" stroke-width="2" stroke-dasharray="2 9" d="M730 439 Q1002 75 1502 76"/>
+<path opacity=".21" d="M795 -28 Q1312 41 1494 339"/>
+<path opacity=".13" d="M749 -26 Q1251 52 1450 371"/>
+</g>
+<circle cx="952" cy="152" r="48" fill="url(#spark)" opacity=".72"/>
+<path fill="url(#comet)" d="M947 154L1235 12L954 155Z"/>
+<use href="#star" transform="translate(952 152) scale(1.77)" fill="#fffad9"/>
+<circle cx="952" cy="152" r="4" fill="#fff"/>
+<circle cx="1264" cy="76" r="5.4" fill="#ffe8c1"/>
+<circle cx="1264" cy="76" r="12" fill="none" stroke="#fbe5ce" opacity=".62"/>
+<g fill="#ffdfa6" opacity=".67">
+<path d="M725 296L884 295L856 298H688ZM818 282L905 280L875 283ZM1276 226L1392 222L1400 225ZM1252 231L1354 229L1328 232ZM876 313L1080 308L1035 313Z"/>
+</g>
+<circle cx="1022" cy="341" r="53" fill="#ffe3a9"/>
+<path fill="#d67777" d="M0 390L557 355L639 336L670 340L779 313L819 323L855 313L902 330L920 325L976 340L1071 308L1097 311L1114 302L1169 308L1264 297L1318 289L1402 268L1440 261V430H0Z"/>
+<path fill="#925b79" d="M378 430L502 365L595 358L691 346L716 337L731 333L757 336L799 322L855 345L875 342L898 353L915 350L958 363L1088 338L1210 307L1304 302L1376 276L1424 273L1440 268V430Z"/>
+<path fill="#52476b" d="M0 363L379 353L459 368L552 349L592 356L623 354L712 382L761 364L804 359L837 352L893 369L942 366L968 377L1002 370L1080 356L1285 299L1313 307L1398 268L1440 280V430H0Z"/>
+<path fill="#282e58" d="M0 308L122 331L152 330L252 357L284 352L360 367L419 359L557 389L606 379L627 380L675 363L700 368L755 375L779 371L842 388L899 380L970 394L1298 336L1383 311L1440 309V430H0Z"/>
+<path fill="#111d39" d="M0 331L152 361L205 355L269 371L315 369L491 405L594 389L628 390L701 399L767 393L829 411L899 390L971 383L1065 352L1133 334L1278 314L1316 308L1353 294L1369 296L1440 264V430H0Z"/>
+<!-- The observatory -->
+<g transform="translate(1185,302)">
+<g fill="#101831">
+ <path d="M-110 -11H-56V31H-111Z M49 -27H105V17H49ZM-119 -14H-53V-9H-119ZM48 -31H109V-26H48Z"/>
+ <path d="M-69 23V-47H68V23Z"/>
+ <path d="M-71 -48A71 71 0 0 1 71 -48Z"/>
+ <path d="M-64 -49A64 65 0 0 1 64 -49Z" fill="url(#metal)"/>
+ <path d="M-70 -50A70 70 0 0 1 54 -94A71 71 0 0 0 -65 -50Z" fill="#ffd7aa"/>
+ <path d="M-45 -46C-46 -77 -34 -102 -17 -114L-3 -117C-14 -108 -24 -83 -21 -47Z"/>
+ <path d="M-65 -39H64V18H-65Z" fill="url(#metal)"/>
+ <path d="M-69 -46H69V-33H-69ZM-20 -34H6V15H-20ZM-72 10H75V24H-72Z"/>
+ <path d="M-76 -52H75V-44H-76Z"/>
+ <path d="M-74 -52H5V-49H-74Z" fill="#f7bc90"/>
+ <path d="M-85 -11H-62V-8H-85Z" fill="#ffe3ae"/>
+ <path d="M-99 -3H-77V6H-99ZM-57 -25H-44V-11H-57ZM-40 -25H-28V-11H-40ZM15 -25H26V-13H15ZM30 -25H42V-13H30ZM81 -21H94V-8H81Z" fill="#ffd998"/>
+ <path d="M48 -25H59V-13H48Z" fill="#e49269"/>
+ <g transform="translate(-31 -84) rotate(28)">
+  <path d="M-73 -11H0V10H-73Z"/><path d="M-79 -14H-68V14H-79Z"/>
+  <path d="M-79 -14H-68V-10H-79ZM-67 -11H-22V-8H-67Z" fill="#ffd5ae"/>
+  <path d="M-51 -12H-46V11H-51ZM-25 -13H-20V11H-25Z" fill="#485378"/>
+ </g>
+ <g fill="none" stroke="#0b1935" stroke-width="2">
+  <path d="M-80 -46V-62H79V-46M-60 -62V-49M-40 -62V-49M-20 -62V-49M0 -62V-49M20 -62V-49M40 -62V-49M60 -62V-49"/>
+  <path d="M93 -30V-82M81 -31L93 -70L104 -31M87 -58H99M85 -44H102M88 -76H98"/>
+ </g>
+ <circle cx="93" cy="-85" r="10" fill="url(#spark)"/><circle cx="93" cy="-85" r="2.5" fill="#ffdb94"/>
+</g>
+</g>
+<path fill="#071228" d="M0 369L125 387L209 381L337 410L410 406L522 422L626 414L655 419L763 418L802 427L901 403L936 400L977 380L1014 372L1050 343L1070 339L1091 319L1117 314L1130 310L1240 310L1258 303L1294 305L1324 328L1354 342L1395 330L1440 323V430H0Z"/>
+<path d="M925 411L1016 379L1062 344L1092 340L1112 320L1132 314L1089 321L1067 340L1048 343L1013 371L976 378Z" fill="#e78070" opacity=".6"/>
+<path d="M1163 314L1121 325L1162 336L1102 349L1081 372L1008 388L947 427L992 400L1093 378L1111 355L1186 336L1136 325L1173 314Z" fill="#43436a"/>
+<g fill="#071228">
+<use href="#tree" transform="translate(-5 373) scale(0.68)"/>
+<use href="#tree" transform="translate(3 375) scale(1.45)"/>
+<use href="#tree" transform="translate(11 376) scale(1.56)"/>
+<use href="#tree" transform="translate(14 376) scale(0.80)"/>
+<use href="#tree" transform="translate(25 378) scale(1.25)"/>
+<use href="#tree" transform="translate(31 379) scale(1.10)"/>
+<use href="#tree" transform="translate(35 380) scale(1.09)"/>
+<use href="#tree" transform="translate(43 381) scale(1.47)"/>
+<use href="#tree" transform="translate(50 382) scale(1.56)"/>
+<use href="#tree" transform="translate(56 383) scale(0.71)"/>
+<use href="#tree" transform="translate(65 384) scale(0.65)"/>
+<use href="#tree" transform="translate(73 386) scale(1.57)"/>
+<use href="#tree" transform="translate(81 387) scale(1.19)"/>
+<use href="#tree" transform="translate(86 388) scale(1.25)"/>
+<use href="#tree" transform="translate(91 388) scale(1.39)"/>
+<use href="#tree" transform="translate(101 390) scale(0.97)"/>
+<use href="#tree" transform="translate(105 391) scale(0.74)"/>
+<use href="#tree" transform="translate(117 392) scale(0.66)"/>
+<use href="#tree" transform="translate(120 393) scale(0.71)"/>
+<use href="#tree" transform="translate(130 395) scale(1.20)"/>
+<use href="#tree" transform="translate(137 396) scale(0.60)"/>
+<use href="#tree" transform="translate(143 397) scale(1.52)"/>
+<use href="#tree" transform="translate(153 398) scale(1.53)"/>
+<use href="#tree" transform="translate(153 395) scale(0.78)"/>
+<use href="#tree" transform="translate(162 395) scale(0.24)"/>
+<use href="#tree" transform="translate(164 395) scale(0.83)"/>
+<use href="#tree" transform="translate(175 396) scale(0.49)"/>
+<use href="#tree" transform="translate(177 396) scale(0.84)"/>
+<use href="#tree" transform="translate(188 396) scale(0.62)"/>
+<use href="#tree" transform="translate(189 396) scale(0.80)"/>
+<use href="#tree" transform="translate(196 397) scale(0.40)"/>
+<use href="#tree" transform="translate(202 397) scale(0.50)"/>
+<use href="#tree" transform="translate(209 397) scale(0.51)"/>
+<use href="#tree" transform="translate(216 398) scale(0.43)"/>
+<use href="#tree" transform="translate(226 398) scale(0.22)"/>
+<use href="#tree" transform="translate(231 398) scale(0.39)"/>
+<use href="#tree" transform="translate(240 399) scale(0.29)"/>
+<use href="#tree" transform="translate(246 399) scale(0.64)"/>
+<use href="#tree" transform="translate(248 399) scale(0.33)"/>
+<use href="#tree" transform="translate(827 432) scale(0.63)"/>
+<use href="#tree" transform="translate(832 431) scale(0.21)"/>
+<use href="#tree" transform="translate(841 428) scale(0.51)"/>
+<use href="#tree" transform="translate(856 424) scale(0.16)"/>
+<use href="#tree" transform="translate(865 422) scale(0.68)"/>
+<use href="#tree" transform="translate(878 419) scale(0.43)"/>
+<use href="#tree" transform="translate(880 418) scale(0.62)"/>
+<use href="#tree" transform="translate(891 415) scale(0.43)"/>
+<use href="#tree" transform="translate(906 412) scale(0.54)"/>
+<use href="#tree" transform="translate(914 409) scale(0.38)"/>
+<use href="#tree" transform="translate(925 407) scale(0.52)"/>
+<use href="#tree" transform="translate(932 405) scale(0.56)"/>
+<use href="#tree" transform="translate(937 403) scale(0.33)"/>
+<use href="#tree" transform="translate(953 399) scale(0.62)"/>
+<use href="#tree" transform="translate(961 397) scale(0.41)"/>
+<use href="#tree" transform="translate(973 394) scale(0.23)"/>
+<use href="#tree" transform="translate(978 393) scale(0.41)"/>
+<use href="#tree" transform="translate(990 390) scale(0.44)"/>
+<use href="#tree" transform="translate(1309 324) scale(0.91)"/>
+<use href="#tree" transform="translate(1310 325) scale(1.12)"/>
+<use href="#tree" transform="translate(1320 332) scale(0.83)"/>
+<use href="#tree" transform="translate(1324 334) scale(0.25)"/>
+<use href="#tree" transform="translate(1332 339) scale(0.46)"/>
+<use href="#tree" transform="translate(1340 345) scale(0.63)"/>
+<use href="#tree" transform="translate(1346 348) scale(0.48)"/>
+<use href="#tree" transform="translate(1351 352) scale(1.02)"/>
+<use href="#tree" transform="translate(1357 355) scale(0.36)"/>
+<use href="#tree" transform="translate(1361 353) scale(1.79)"/>
+<use href="#tree" transform="translate(1369 351) scale(1.42)"/>
+<use href="#tree" transform="translate(1376 348) scale(0.56)"/>
+<use href="#tree" transform="translate(1378 348) scale(0.65)"/>
+<use href="#tree" transform="translate(1386 345) scale(0.87)"/>
+<use href="#tree" transform="translate(1393 343) scale(1.35)"/>
+<use href="#tree" transform="translate(1398 341) scale(1.51)"/>
+<use href="#tree" transform="translate(1405 339) scale(0.69)"/>
+<use href="#tree" transform="translate(1408 337) scale(0.98)"/>
+<use href="#tree" transform="translate(1413 336) scale(0.63)"/>
+<use href="#tree" transform="translate(1416 335) scale(0.52)"/>
+<use href="#tree" transform="translate(1423 332) scale(1.79)"/>
+<use href="#tree" transform="translate(1430 330) scale(0.75)"/>
+<use href="#tree" transform="translate(1436 328) scale(0.77)"/>
+<use href="#tree" transform="translate(1438 327) scale(0.74)"/>
+</g>
+<g fill="#f5f7ff" font-family="Arial, Helvetica, sans-serif">
+ <g transform="translate(100 106)" fill="#ffaf75">
+  <path d="M0 -23Q1 -2 22 0Q1 1 0 23Q-2 1 -22 0Q-2 -2 0 -23Z"/>
+  <path d="M-13 -13L13 13M-13 13L13 -13" stroke="#ffaf75" stroke-width="2.7"/>
+ </g>
+ <text x="142" y="114" font-size="23" font-weight="600" letter-spacing="5.6" fill="#ffbe8d">CODE &amp; CINEMA</text>
+ <text x="76" y="233" font-size="117" font-weight="700" letter-spacing="-5.3">Johnmiside</text>
+ <text x="84" y="308" font-size="38" font-weight="500" letter-spacing="2" fill="#dbe4fd" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">AI 工具开发与创意编程</text>
+</g>
+</g></svg>
